@@ -1,3 +1,16 @@
-Welcome to the project_rei wiki!
+# **Project Rei**
+**The Legends of Reider**, or simply known as `Project Rei`, started on February 17, 2023. Its aim was to create an **Isometrical TPS Game** using Unity Engine in honor of **Programming Philippines**. The project was first presented by hddnblde, and was later joined by other developers to help and program the game.
 
-# testing muna mga morons
+## _Hot Links_
+COMING SOON
+
+## _Developer Team_
+* hddnblde
+* niverg
+* desu
+* PS Hitori
+* brotherbutaw
+* Alien51
+* umi
+* cREED
+* Greoh
