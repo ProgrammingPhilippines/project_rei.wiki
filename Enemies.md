@@ -1,1 +1,19 @@
-# COMING SOON MORONS
+# Enemies
+`Enemies` are hostile entities in the game that causes and brings harm to players. There are lots of variety of enemies in `Project Rei`, all of them listen below;
+
+
+***
+
+
+## _Discord Raider_
+`Discord Raider` are entities that are seen normally in gameplay and is regarded as the default enemy in-game.
+* **Health** ; ???
+* **Speed** ; ???
+* **Danger** ; ???
+
+These type of enemies are seen having different variants, `Dark Discord Raider` and `Light Discord Raider`.
+### _Dark Discord Raider_
+`Dark Discord Raider` is a type of variant that is seen on `Discord Raider` normally. Their humanoid properties hasn't changed, but features black-pigmented skin.
+
+### _Light Discord Raider_
+`Dark Discord Raider` is a type of variant that is seen on `Discord Raider` rarely. Their humanoid properties has been modified and features white-pigmented skin.
