@@ -14,4 +14,4 @@ These type of enemies are seen having different variants, `Dark Discord Raider` 
 `Dark Discord Raider` is a type of variant that is seen on `Discord Raider` normally. Their humanoid properties hasn't changed, but features black-pigmented skin.
 
 ### _Light Discord Raider_
-`Dark Discord Raider` is a type of variant that is seen on `Discord Raider` rarely. Their humanoid properties has been modified and features white-pigmented skin. Upon its death, it may affect the player's vision using a flashbang causing players to get flash-blindness and afterimages.
+`LightDiscord Raider` is a type of variant that is seen on `Discord Raider` rarely. Their humanoid properties has been greatly modified and features white-pigmented skin. Upon its death, it may affect the player's vision using a flashbang causing players to get flash-blindness and afterimages.
