@@ -18,7 +18,7 @@
 * **Damage** ; ???
 * **Cooldown** ; ???
 
-||
+||-= 🔉
 * **Gun Shoot SFX**
 
 ## ➤ _Tranquilizer_
@@ -30,7 +30,7 @@
 * **Damage** ; ???
 * **Cooldown** ; ???
 
-||
+||-= 🔉
 * **Tranquilizer Shoot SFX**
 * **Tranquilizer Reload SFX**
 
@@ -41,5 +41,5 @@
 * **Damage** ; ???
 * **Cooldown** ; ???
 
-||
+||-= 🔉
 * **Hammer Sway SFX**
