@@ -1,4 +1,4 @@
-`Enemies` are hostile entities in the game that causes and brings harm to players. There are a variety of enemies in `project_rei`, all of them listen below;
+`Enemies` are hostile entities in the game that causes and brings harm to players. There are the variety of enemies in `project_rei`, all of them listen below;
 
 ***
 
