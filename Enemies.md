@@ -8,6 +8,13 @@
 * **Speed** ; ???
 * **Danger** ; ???
 
+||-= 🔉
+* **Enemy Damage SFX**
+* **Enemy Hurt SFX**
+* **Enemy Death SFX**
+* **Enemy Flashbang SFX** _(for `Light Discord Raider`)_
+* **Enemy Hearing Eerie SFX** _(for `Light Discord Raider`)_
+
 These type of enemies are seen having different variants, `Dark Discord Raider` and `Light Discord Raider`.
 ### • _Dark Discord Raider_
 `Dark Discord Raider` is a type of variant that is seen on `Discord Raider` normally. Their humanoid properties hasn't changed, but features black-pigmented skin.
