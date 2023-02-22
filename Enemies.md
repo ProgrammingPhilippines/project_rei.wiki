@@ -10,7 +10,6 @@
 
 ||-= 🔉
 * **Enemy Damage SFX**
-* **Enemy Hurt SFX**
 * **Enemy Death SFX**
 * **Enemy Flashbang SFX** _(for `Light Discord Raider`)_
 * **Enemy Hearing Eerie SFX** _(for `Light Discord Raider`)_
