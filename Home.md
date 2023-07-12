@@ -7,14 +7,3 @@
 * [Maps](https://github.com/ProgrammingPhilippines/project_rei/wiki/Maps)
 
 ## ➤ _Developer Team_
-* hddnblde
-* niverg
-* desu
-* PS Hitori
-* brotherbutaw
-* Nile
-* earl
-* Alien51
-* umi
-* cREED
-* Greoh
